@@ -5,6 +5,7 @@ All events have the following attributes:
 * `id  (str)` : the unique id of the event.
 * `src (str)` : the source of the event (unique id).
 * `dst (str)` : the destination of the event (unique id).
+* `time (float)` : current time step.
 * `data (dict)` : a collection of additional values that may be used in processing the event.
 
 # Widget Events
