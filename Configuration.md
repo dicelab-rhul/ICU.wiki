@@ -8,7 +8,7 @@ ICU can be configured in the `config.json` file.
 * **screen_height** (int) - height of ICU window. Default: 800
 * **screen_width** (int) - width of the ICU window. Default: 800
 * **screen_x** (int) - x position of the ICU window. Default: 0
-* **screen_y** - y position of the ICU window. Default: 0
+* **screen_y** (int) - y position of the ICU window. Default: 0
 }
 
 ## Event Configuration
