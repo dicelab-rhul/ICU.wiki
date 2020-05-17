@@ -53,6 +53,12 @@ Takes the form `uniform(a,b)` where `a` and `b` are the lower and upper bounds (
 #### Normal Distribution
 Takes the form `normal(mu, sigma)` where `mu` and `sigma` are the mean and standard deviation of a Gaussian distribution, `"schedule_scale" : normal(1000,100)`, will trigger events at random intervals centered around 1000ms. Note that negative sample values are treated at 0 (i.e. immediately trigger and event).
 
+# Widgets
+* `schedule_scale`
+* `schedule_tracking`
+* `schedule_warning_light`
+
+
 
 
 
