@@ -12,11 +12,21 @@ ICU can be configured in the `config.json` file.
 }
 
 ## Event Configuration
-Internal ICU events can be triggered according to schedules defined in the configuration. There are four kinds of schedules that can be specified, single, multi, repeating, and custom.
+Internal ICU events can be triggered according to schedules defined in the configuration. There are four kinds of schedules that can be specified, single, multi, repeating, and custom. Schedules are specified in the `"schedule`" section of the `config.json` file, for example:
+```
+{ 
+   "schedule": {
+      "scale_0": 1000,
+      "scale_1": 1500,
+      "scale_2": 2000,
+      "scale_3": 2500
+   }
+}
 
+```
 ### Single-Event Schedule
 
-A single event schedule is specified simple as an integer, `"schedule_scale" : 1000` will cause a `scale` event to happen at 1000ms after ICU begins.
+A single event schedule is specified simple as an integer, `"scale_0" : 1000` will cause an event to happen 1000ms after ICU begins.
 
 ```
 t: 0 ------ 1000 ------ 2000 ------ 3000 ---
@@ -25,7 +35,7 @@ e: ---------- | ----------------------------
 
 ### Multi-Event Schedule
 
-Multiple events can be schedules using a list of integer values, specified with square brackets `[ ]`, `"schedule_scale" : [1000, 2000]` will trigger an event at 1000ms then wait 2000ms before triggering a second event.
+Multiple events can be schedules using a list of integer values, specified with square brackets `[ ]`, `"scale_0" : [1000, 2000]` will trigger an event at 1000ms then wait 2000ms before triggering a second event.
 
 ```
 t: 0 ------ 1000 ------ 2000 ------ 3000 ---
@@ -34,7 +44,7 @@ e: ---------- | --------------------- | ----
 
 ### Repeating-Event Schedule
 
-Events schedules can be repeated by enclosing a list in a second pair of square brackets, `"schedule_scale" : [[500, 1000]]`.
+Events schedules can be repeated by enclosing a list in a second pair of square brackets, `"scale_0" : [[500, 1000]]`.
 
 ```
 t: 0 ------- 1000 ------- 2000 ------- 3000 ---
