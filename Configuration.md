@@ -26,7 +26,7 @@ Internal ICU events can be triggered according to schedules defined in the confi
 ```
 ### Single-Event Schedule
 
-A single event schedule is specified simple as an integer, `"Scale:0" : 1000` will cause an event to happen 1000ms after ICU begins.
+A single event schedule is specified simply as an integer, `"Scale:0" : 1000` will cause an event to happen 1000ms after ICU begins.
 
 ```
 t: 0 ------ 1000 ------ 2000 ------ 3000 ---
