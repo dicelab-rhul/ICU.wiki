@@ -63,6 +63,26 @@ In the above configuration, tank A will have a maximum capacity of 2000 units of
 In the above configuration, scale 1 will have 11 possible slider position and the slider will start at position 0 (at the top of the scale).
 
 
+## Overlay Configuration
+
+ICU provides support for an overlay, including highlighting widgets, displaying warnings etc. The following options are available under `overlay`.
+#### Options
+* `transparent` : 
+* `highlight_colour`
+* `highlight_thickness`
+* `outline`
+* `arrow`
+* `arrow_colour` : TODO
+* `arrow_scale` : TODO
+
+
+
+
+
+
+
+
+
 
 
 ## Event Configuration
@@ -115,5 +135,24 @@ Some common distributions have been defined for convenience.
 Takes the form `uniform(a,b)` where `a` and `b` are the lower and upper bounds (int > 0) of the domain, `"schedule_scale" : uniform(0, 1000)`, will trigger an event at random intervals between 0 and 1 second.
 #### Normal Distribution
 Takes the form `normal(mu, sigma)` where `mu` and `sigma` are the mean and standard deviation of a Gaussian distribution, `"schedule_scale" : normal(1000,100)`, will trigger events at random intervals centered around 1000ms. Note that negative sample values are treated as 0 (i.e. immediately trigger the event).
+
+## Cosmetic Options
+
+Many of the display properties of widgets in ICU can be configured, common options include:
+* `background_colour` : set the background colour of a widget.
+* `outline_colour`    : set the outline colour of a widget. (default black)
+* `outline_thickness` : set the outline thickness of a widget (default 3)
+
+All colour options may be specified as a string e.g. `"red"` (see the [full list](http://www.science.smith.edu/dftwiki/index.php/Color_Charts_for_TKinter)) or as a hexadecimal string e.g. `"#ff0000"`.
+
+A number of widgets have specific cosmetic options, below is a comprehensive list.
+* `"WarningLight:0" : {"on_colour":"blue", "off_colour":"white", "outline_colour":"green", "outline_thickness":10}`
+* `"Scale:0" : {"background_colour":"blue", "outline_colour":"green", "outline_thickness":10, "slider_colour":"white"}`
+
+
+
+
+
+
 
 
