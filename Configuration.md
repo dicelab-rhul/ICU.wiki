@@ -11,6 +11,57 @@ ICU can be configured in the `config.json` file.
 * **screen_y** (int) - y position of the ICU window. Default: 0
 }
 
+## Task Configuration
+Tasks can be enabled/disabled using the `task` configuration options:
+```
+"task" : {
+    "system" : true,
+    "track" : false,
+    "fuel" : false
+}
+```
+The above configuration will disable both the tracking and fuel monitoring tasks, leaving the system monitoring task. All tasks are enabled by default. 
+
+### Tracking
+The speed (pixels per second) of the moving target can be set with the `"speed"` option:
+```
+"Target:0" : { "speed" : 40 },
+```
+
+### Fuel Monitoring
+
+#### Options
+* `flow_rate` : flow of fuel (units per second) of a pump.
+* `event_rate` : frequency of transfer events for a pump.
+* `capacity` : the capacity of a tank.
+* `fuel` : the initial amount of fuel in a tank.
+
+#### Example (1) - Pump Options
+```
+"Pump:AB" : { "flow_rate": 10, "event_rate": 1}
+```
+For the above configuration for pump AB, 1 `transfer` event is triggered every second, each event transferring 10 units of fuel from tank A to tank B. Increasing the event rate to 10 would have the effect of 10 events being triggered (uniformly over a 1 second) with each event transferring 1 unit of fuel. Note that higher event rates lead to a smoother fuel animation but at the cost of many more events being generated.
+
+#### Example (2) - Tank Options
+```
+"Tank:A : {"capacity":2000, "fuel":1000}
+```
+In the above configuration, tank A will have a maximum capacity of 2000 units of fuel and start with 1000 units of fuel.
+
+### System Monitoring
+#### Options: 
+* `size` : the size (number of possible slider positions) of a scale (default 11)
+* `position` : the initial position of the slider (default 5) 
+
+#### Example (1) - Scale Options
+```
+"Scale:1" : {"size":11, "position":0},
+```
+In the above configuration, scale 1 will have 11 possible slider position and the slider will start at position 0 (at the top of the scale).
+
+
+
+
 ## Event Configuration
 Internal ICU events can be triggered according to schedules defined in the configuration. There are four kinds of schedules that can be specified, single, multi, repeating, and custom. Schedules are specified in the `"schedule`" section of the `config.json` file, for example:
 ```
