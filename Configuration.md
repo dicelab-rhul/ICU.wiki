@@ -23,10 +23,13 @@ Tasks can be enabled/disabled using the `task` configuration options:
 The above configuration will disable both the tracking and fuel monitoring tasks, leaving the system monitoring task. All tasks are enabled by default. 
 
 ### Tracking
-The speed (pixels per second) of the moving target can be set with the `"speed"` option:
+#### Options
+* `speed` : the speed of the target (pixels per second) (default 40).
+#### Example (1) - Target
 ```
-"Target:0" : { "speed" : 40 },
+"Target:0" : { "speed" : 40 }
 ```
+In the above configuration, the target will move at a speed of 40 pixels per second and according to its movement event generator. By default, an update to the targets position is calculated independently of the targets event `schedule`.
 
 ### Fuel Monitoring
 
