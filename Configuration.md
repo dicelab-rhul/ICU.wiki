@@ -40,7 +40,7 @@ In the above configuration, the target will move 2 pixels per `move` event and a
 * `fuel` : the initial amount of fuel in a tank.
 * `burn_rate` : burn of fuel (units per second) of a main tank.
 * `accept_position` : the ideal fuel level for a main tank [0-1].
-* `accept_proportion` : the range of fuel values that are acceptable, centered around `accept_position` [0-1].
+* `accept_proportion` : the range of fuel values that are acceptable, centered around the ideal fuel value [0-1].
 
 #### Example (1) - Pump Options
 ```
