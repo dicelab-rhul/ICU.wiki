@@ -70,13 +70,13 @@ In the above configuration, scale 1 will have 11 possible slider position and th
 
 ICU provides support for an overlay, including highlighting widgets, displaying warnings etc. The following options are available under `overlay`.
 #### Options
-* `transparent` : 
-* `highlight_colour`
-* `highlight_thickness`
-* `outline`
-* `arrow`
-* `arrow_colour` : TODO
-* `arrow_scale` : TODO
+* `transparent (bool)` : transparency value of a highlight box (true for transparent).
+* `highlight_colour (bool)` : colour value of a highlight box.
+* `highlight_thickness (int)` : thickness of the highlight box outline.
+* `outline (bool)` : use an outline for the highlight box.
+* `arrow (bool)` : TODO
+* `arrow_colour (colour)` : TODO
+* `arrow_scale (float)` : TODO
 
 
 
