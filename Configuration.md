@@ -27,9 +27,9 @@ The above configuration will disable both the tracking and fuel monitoring tasks
 * `speed` : the speed of the target (pixels per second) (default 40).
 #### Example (1) - Target
 ```
-"Target:0" : { "speed" : 40 }
+"Target:0" : { "step" : 2 }
 ```
-In the above configuration, the target will move at a speed of 40 pixels per second and according to its movement event generator. By default, an update to the targets position is calculated independently of the targets event `schedule`.
+In the above configuration, the target will move 2 pixels per `move` event and according to its movement schedule.
 
 ### Fuel Monitoring
 
@@ -38,6 +38,9 @@ In the above configuration, the target will move at a speed of 40 pixels per sec
 * `event_rate` : frequency of transfer events for a pump.
 * `capacity` : the capacity of a tank.
 * `fuel` : the initial amount of fuel in a tank.
+* `burn_rate` : burn of fuel (units per second) of a main tank.
+* `accept_position` : the ideal fuel level for a main tank [0-1].
+* `accept_proportion` : the range of fuel values that are acceptable, centered around `accept_position` [0-1].
 
 #### Example (1) - Pump Options
 ```
@@ -47,9 +50,9 @@ For the above configuration for pump AB, 1 `transfer` event is triggered every s
 
 #### Example (2) - Tank Options
 ```
-"Tank:A : {"capacity":2000, "fuel":1000}
+"FuelTank:A" : {"capacity":2000, "fuel":1000, "burn_rate":10}
 ```
-In the above configuration, tank A will have a maximum capacity of 2000 units of fuel and start with 1000 units of fuel.
+In the above configuration, tank A will have a maximum capacity of 2000 units of fuel and start with 1000 units of fuel and burn 10 units of fuel per second. Note that only the main tanks (`FuelTank:A` and `FuelTank:B`) can burn fuel.
 
 ### System Monitoring
 #### Options: 
