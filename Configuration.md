@@ -7,9 +7,9 @@ ICU can be configured in the `config.json` file.
 * `screen_full (bool)` - full screen the ICU window (ignores other screen options). Default: false
 * `screen_aspect (tuple)` - fix the aspect ratio of the ICU window. Default: [1,1].
 * `screen_resizable (bool)` - can the ICU window be resized. Default: true.
-* `screen_height (int)` - height of the ICU window. Default: 600.
-* `screen_width (int)` - width of the ICU window. Default: 600.
-* `screen_size (tuple)` - size of the ICU window. Default [600, 600].
+* `screen_height (int)` - height of the ICU window. Default: 800.
+* `screen_width (int)` - width of the ICU window. Default: 800.
+* `screen_size (tuple)` - size of the ICU window. Default [800, 800].
 * `screen_min_size (tuple)` - minimum size of the ICU window (ignores aspect ratio). Default: [100,100].
 * `screen_max_size (tuple)` - maximum size of the ICU window (ignores aspect ratio). Default: [2000,2000].
 * `screen_x (int)` - x position of the ICU window. Default: 0.
