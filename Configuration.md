@@ -4,12 +4,18 @@ ICU can be configured in the `config.json` file.
 
 ## General Configuration
 
-* **screen_full** (true, false) - full screen ICU window (ignores screen_height/screen_width options). Default: false
-* **screen_height** (int) - height of ICU window. Default: 800
-* **screen_width** (int) - width of the ICU window. Default: 800
-* **screen_x** (int) - x position of the ICU window. Default: 0
-* **screen_y** (int) - y position of the ICU window. Default: 0
-}
+* `screen_full (bool)` - full screen the ICU window (ignores other screen options). Default: false
+* `screen_aspect (tuple)` - fix the aspect ratio of the ICU window. Default: [1,1].
+* `screen_resizable (bool)` - can the ICU window be resized. Default: true.
+* `screen_height (int)` - height of the ICU window. Default: 600.
+* `screen_width (int)` - width of the ICU window. Default: 600.
+* `screen_size (tuple)` - size of the ICU window. Default [600, 600].
+* `screen_min_size (tuple)` - the minimum size of the ICU window (ignores aspect ratio). Default: [100,100].
+* `screen_max_size (tuple)` - the maximum size of the ICU window (ignores aspect ratio). Default: [2000,2000].
+* `screen_x (int)` - x position of the ICU window. Default: 0.
+* `screen_y (int)` - y position of the ICU window. Default: 0.
+* `screen_position (tuple)` - position of the ICU window. Default [0,0].
+
 
 ## Task Configuration
 Tasks can be enabled/disabled using the `task` configuration options:
