@@ -141,9 +141,9 @@ More complex schedules can be specified programmatically by subclassing `icu.con
 Some common distributions have been defined for convenience.
 
 #### Uniform Distribution
-Takes the form `uniform(a,b)` where `a` and `b` are the lower and upper bounds (int > 0) of the domain, `"schedule_scale" : uniform(0, 1000)`, will trigger an event at random intervals between 0 and 1 second.
+Takes the form `uniform(a,b)` where `a` and `b` are the lower and upper bounds (int > 0) of the domain, `"Scale:0" : uniform(0, 1000)`, will trigger an event at random intervals between 0 and 1 second.
 #### Normal Distribution
-Takes the form `normal(mu, sigma)` where `mu` and `sigma` are the mean and standard deviation of a Gaussian distribution, `"schedule_scale" : normal(1000,100)`, will trigger events at random intervals centered around 1000ms. Note that negative sample values are treated as 0 (i.e. immediately trigger the event).
+Takes the form `normal(mu, sigma)` where `mu` and `sigma` are the mean and standard deviation of a Gaussian distribution, `"Scale:0" : normal(1000,100)`, will trigger events at random intervals centered around 1000ms. Note that negative sample values are treated as 0 (i.e. immediately trigger the event).
 
 ## Cosmetic Options
 
