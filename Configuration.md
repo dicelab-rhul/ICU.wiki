@@ -30,7 +30,8 @@ The above configuration will disable both the tracking and fuel monitoring tasks
 
 ### Tracking
 #### Options
-* `speed` : the speed of the target (pixels per second) (default 40).
+* `step` : distance in pixels moved by the tracking target after each (non-user action) event.
+* `invert` : invert controls (true/false).
 #### Example (1) - Target
 ```
 "Target:0" : { "step" : 2 }
