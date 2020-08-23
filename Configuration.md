@@ -17,6 +17,8 @@ ICU can be configured in the `config.json` file.
 * `screen_position (tuple)` - position of the ICU window. Default [0,0].
 
 
+----------------------------------------- 
+
 ## Task Configuration
 Tasks can be enabled/disabled using the `task` configuration options:
 ```
@@ -29,6 +31,7 @@ Tasks can be enabled/disabled using the `task` configuration options:
 The above configuration will disable both the tracking and fuel monitoring tasks, leaving the system monitoring task. All tasks are enabled by default. 
 
 ### Tracking
+
 #### Options
 * `step` : distance in pixels moved by the tracking target after each (non-user action) event.
 * `invert` : invert controls (true/false).
@@ -68,10 +71,11 @@ In the above configuration, tank A will have a maximum capacity of 2000 units of
 
 #### Example (1) - Scale Options
 ```
-"Scale:1" : {"size":11, "position":0},
+"Scale:0" : {"size":11, "position":0},
 ```
-In the above configuration, scale 1 will have 11 possible slider position and the slider will start at position 0 (at the top of the scale).
+In the above configuration, scale 0 will have 11 possible slider position and the slider will start at position 0 (at the top of the scale).
 
+----------------------------------------- 
 
 ## Overlay Configuration
 
@@ -85,15 +89,7 @@ ICU provides support for an overlay, including highlighting widgets, displaying 
 * `arrow_colour (colour)` : TODO
 * `arrow_scale (float)` : TODO
 
-
-
-
-
-
-
-
-
-
+----------------------------------------- 
 
 ## Event Configuration
 Internal ICU events can be triggered according to schedules defined in the configuration. There are four kinds of schedules that can be specified, single, multi, repeating, and custom. Schedules are specified in the `"schedule`" section of the `config.json` file, for example:
