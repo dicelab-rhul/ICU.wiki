@@ -11,7 +11,7 @@ Warning light widgets switch between on and off states. Warning Lights are [conf
 * clickable: `True`
 
 ### Scale
-Scale widgets consist of a slider that moves up and down, clicking will bring the slider to the center. Scale widgets are [configurable](https://github.com/dicelab-rhul/ICU/wiki/Configuration). 
+Scale widgets consist of a slider that moves up and down, clicking on (1) will bring the slider to the center. Scale widgets are [configurable](https://github.com/dicelab-rhul/ICU/wiki/Configuration). 
 
 * unique ID: `Scale<i>`, e.g. `Scale:0`, `Scale:1`, `Scale:2`, ... 
 * clickable: `True`
@@ -42,3 +42,6 @@ Moves around the tracking plane. The target widget is [configurable](https://git
 
 * unique ID: `Target:0`
 * clickable: `False`
+
+
+# TODO demo images
