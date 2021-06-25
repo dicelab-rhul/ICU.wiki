@@ -4,6 +4,8 @@ An implementation of [MATBII](https://matb.larc.nasa.gov/) in Python 3.7+ with a
 
 ICU is implemented as an event system that is easy to interface with. Interface meta data and all internal events are exposed via a simple event-based python API. ICU includes support for various kinds of user input - mouse, keyboard, joy stick, eye tracking.
 
+For further details and documentation see our [website](https://dicelab-rhul.github.io/ICU/).
+
 ## Installation
 with pip:
 ```
@@ -23,3 +25,4 @@ ICU uses a configuration file to allow users to modified many aspects of the sys
 ```
 python -m icu -c config.json
 ```
+
